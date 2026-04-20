@@ -1,0 +1,737 @@
+3M Company	MMM
+Abbott Laboratories Common Stock	ABT
+AbbVie Inc. Common Stock	ABBV
+Abercrombie & Fitch Company	ANF
+ACADIA Pharmaceuticals	ACAD
+Accenture plc	ACN
+ACNB Corporation - Common Stock	ACNB
+ACRES Commercial Realty Corp. Common Stock	ACR
+Adobe Inc. - Common Stock	ADBE
+Advanced Micro Devices Inc	AMD
+Affirm Holdings Inc	AFRM
+Aflac Inc	AFL
+Agilent Technologies	A
+Agnico Eagle Mines Limited	AEM
+Air Products and Chemicals	APD
+Airbnb	ABNB
+Alaska Air Group	ALK
+Albemarle Corp	ALB
+Alcoa Corp	AA
+Alcon Inc. Ordinary Shares	ALC
+ALIBABA	BABA
+Align Technology Inc	ALGN
+Alliance Resource Partners LP	ARLP
+Ally Financial	ALLY
+Alphabet Inc. - Class A Common Stock	GOOGL
+Alphatec Holdings	ATEC
+Altria Group	MO
+AMAZON COM INC	AMZN
+Amdocs Ltd	DOX
+American Airlines Group	AAL
+American Electric Power Company	AEP
+American Express Company	AXP
+American International Group	AIG
+American Tower Corp	AMT
+AMETEK	AME
+Amgen Inc	AMGN
+Amkor Technology, Inc	AMKR
+Amphenol	APH
+Analog Devices Inc	ADI
+Anterix Inc. - Common Stock	ATEX
+Antero Resources Corp	AR
+APA Corporation	APA
+Apellis Pharmaceuticals Inc	APLS
+APPLE COMPUTER INC	AAPL
+Applied Materials Inc	AMAT
+Applied Opt	AAOI
+Applovin Corp	APP
+Aptiv PLC	APTV
+Aramark Holdings	ARMK
+Arch Capital Group Ltd	ACGL
+Archer-Daniels-Midland Company	ADM
+Archrock, Inc.	AROC
+Arista Networks	ANET
+Arm Holdings ADR	ARM
+Arthur J. Gallagher	AJG
+Asana Inc	ASAN
+ASML Holding NV ADR	ASML
+AstraZeneca PLC ADR	AZN
+AT&T	T
+Atlas Energy Solutions Inc. Class A Common Stock	AESI
+Aurinia Pharmaceuticals Inc	AUPH
+Autodesk Inc	ADSK
+Autoliv Inc	ALV
+Automatic Data Processing	ADP
+AutoZone Inc.	AZO
+Avantor Inc	AVTR
+Avery Dennison Corporation	AVY
+Axcelis Technologies Inc	ACLS
+Axon Enterprise Inc.	AXON
+Baidu Inc	BIDU
+Baker Hughes Co	BKR
+Ball Corporation	BALL
+BANK OF AMERICA	BAC
+Baxter International Inc	BAX
+Bellring Brands LLC	BRBR
+Berkshire Hathaway B	BRK-B
+Best Buy Co.	BBY
+BHP Group Ltd ADR	BHP
+Bilibili Inc	BILI
+Bill Com Holdings	BILL
+Bio-Techne Corp - Common Stock	TECH
+Biogen Inc	BIIB
+BioNTech SE	BNTX
+Black Stone Minerals LP	BSM
+Blackrock Inc	BLK
+Blackstone Inc. Common Stock	BX
+Block Inc	XYZ
+Bloom Energy Corp	BE
+Bluelinx Holdings Inc. Common Stock	BXC
+Boeing Co	BA
+Booking Holdings	BKNG
+BorgWarner Inc	BWA
+Boston Properties Inc	BXP
+Boston Scientific Corp	BSX
+BP p.l.c. Common Stock	BP
+Braze Inc	BRZE
+BridgeBio Pharma Inc	BBIO
+Bristol-Myers Squibb Company	BMY
+Brixmor Property Group Inc. Common Stock	BRX
+Broadcom Inc	AVGO
+Brookfield Corporation	BN
+Brown & Brown Inc.	BRO
+Bruker Corporation	BRKR
+Brunswick Corporation	BC
+Buckle Inc	BKE
+Build-A-Bear Workshop Inc	BBW
+Builders FirstSource	BLDR
+Bunge Limited	BG
+C3.ai	AI
+Cabot Corporation	CBT
+Cadence Design Systems	CDNS
+Cadre Holdings, Inc	CDRE
+Caesars Entertainment Corporation	CZR
+Cal-Maine Foods Inc	CALM
+Cameco Corp	CCJ
+Campbell Soup Company	CPB
+Canadian Natural Resources Limited Common Stock	CNQ
+Canadian Pacific Kansas City	CP
+Capital One Financial Corporation	COF
+Cardinal Health Inc.	CAH
+Carlyle Group Inc	CG
+CarMax Inc	KMX
+Carnival Corporation Common Stock	CCL
+Carrier Global Corp	CARR
+Carvana Co	CVNA
+Caterpillar Inc	CAT
+Cathay General Bancorp - Common Stock	CATY
+CAVA Group Inc	CAVA
+Cboe Global Markets Inc.	CBOE
+CDW Corp	CDW
+Celestica Inc	CLS
+Cellebrite DI	CLBT
+Celsius Holdings	CELH
+Cencora Inc	COR
+CF Industries Holdings Inc	CF
+Charles River Laboratories	CRL
+Charles Schwab Corporation (The) Common Stock	SCHW
+Charter Communications	CHTR
+Check Point Software Technologies	CHKP
+Chesapeake Utilities Corporation Common Stock	CPK
+Chevron Corporation Common Stock	CVX
+Chewy	CHWY
+Chipotle Mexican Grill	CMG
+Choice Hotels International	CHH
+Chubb Limited Common Stock	CB
+Ciena Corp	CIEN
+Cintas Corporation	CTAS
+Cisco Systems Inc	CSCO
+Citigroup	C
+Citizens Financial Group	CFG
+Civeo Corporation (Canada) Common Shares	CVEO
+Clean Harbors, Inc	CLH
+CleanSpark Inc	CLSK
+Clearwater Analytics Holdings	CWAN
+Clorox Co	CLX
+Cloudflare Inc	NET
+CME Group Inc	CME
+Coca-Cola Company (The) Common Stock	KO
+Coca-Cola European Partners PLC	CCEP
+Cognizant Technology Solutions Corp Class A	CTSH
+Coinbase Global	COIN
+Colgate-Palmolive Company Common Stock	CL
+Comcast Corp	CMCSA
+Comfort Systems USA Inc.	FIX
+Comstock Resources Inc	CRK
+Confluent Inc	CFLT
+ConocoPhillips	COP
+Constellation Brands Inc Class A	STZ
+Constellation Energy Corp	CEG
+Constellium Nv	CSTM
+Copart Inc	CPRT
+Core & Main	CNM
+Core Scientific Inc	CORZ
+Corebridge Financial Inc	CRBG
+Corning Incorporated	GLW
+Corteva Inc	CTVA
+CoStar Group Inc	CSGP
+Costco Wholesale Corp	COST
+Coupang LLC	CPNG
+Credo Technology Group Holding Ltd - Ordinary Shares	CRDO
+Crispr Therapeutics AG	CRSP
+Crocs	CROX
+Crowdstrike Holdings Inc	CRWD
+Crown Holdings, Inc	CCK
+CSG Systems International	CSGS
+CSX Corporation	CSX
+Cummins Inc.	CMI
+Curtiss-Wright Corporation	CW
+CVS Health Corp	CVS
+D.R. Horton	DHI
+Danaher Corporation	DHR
+Darden Restaurants	DRI
+Datadog Inc	DDOG
+Dave & Buster’s Entertainment	PLAY
+Deckers Outdoor Corporation	DECK
+Deere & Company	DE
+Dell Technologies Inc	DELL
+Delta Air Lines	DAL
+DEUTSCHE BANK	DB
+Devon Energy Corporation	DVN
+DexCom Inc	DXCM
+Diamondback Energy	FANG
+Dick’s Sporting Goods Inc	DKS
+DigitalOcean Holdings, Inc	DOCN
+DISNEY (WALT)	DIS
+DocuSign Inc	DOCU
+Dollar General Corporation	DG
+Dollar Tree Inc	DLTR
+Dominion Energy Inc	D
+Domino's Pizza Inc Common Stock	DPZ
+DoorDash	DASH
+Dorchester Minerals LP	DMLP
+Dover Corporation	DOV
+Dow Inc	DOW
+Doximity Inc	DOCS
+DraftKings Inc. - Class A Common Stock	DKNG
+Dropbox	DBX
+DTE Energy Company	DTE
+Duke Energy Corporation	DUK
+Duolingo Inc	DUOL
+DuPont de Nemours	DD
+Dutch Bros Inc	BROS
+DXC Technology Co	DXC
+Dynatrace Inc	DT
+Eagle Materials Inc	EXP
+East West Bancorp	EWBC
+Eaton Corporation PLC	ETN
+eBay Inc	EBAY
+Ecolab Inc. Common Stock	ECL
+Edison International	EIX
+Edwards Lifesciences Corporation	EW
+Ehang Holdings	EH
+Elbit Systems Ltd.	ESLT
+Eldorado Gold Corporation Ordinary Shares	EGO
+Electronic Arts Inc. - Common Stock	EA
+Elevance Health Inc	ELV
+Eli Lilly and Company Common Stock	LLY
+EMCOR Group	EME
+Emerson Electric Company	EMR
+Enbridge Inc	ENB
+Endeavor Group Holdings Inc	EDR.TO
+Energizer Holdings	ENR
+Energy Transfer Equity LP	ET
+Enhabit	EHAB
+Ennis	EBF
+Enovix Corp	ENVX
+Enphase Energy Inc	ENPH
+Envista Holdings Corp	NVST
+EOG Resources	EOG
+EQT Corporation	EQT
+Equinor ASA ADR	EQNR
+Estee Lauder Companies	EL
+Etsy	ETSY
+Evolent Health Inc	EVH
+Exelon Corporation	EXC
+EXPEDIA	EXPE
+Extra Space Storage	EXR
+Extreme Networks Inc	EXTR
+Exxon Mobil Corp	XOM
+F.N.B. Corp	FNB
+FactSet Research Systems Inc.	FDS
+Fair Isaac Corporation	FICO
+Fastenal Company	FAST
+FedEx Corporation Common Stock	FDX
+Ferguson Enterprises Inc	FERG
+Ferrari N.V. Common Shares	RACE
+Fifth Third Bancorp	FITB
+FIGS, Inc	FIGS
+First Solar Inc	FSLR
+FirstEnergy Corporation	FE
+Fiserv Inc.	FISV
+Flex Ltd	FLEX
+Ford Motor Company	F
+Fortinet Inc	FTNT
+Fortive Corp	FTV
+Fox Corp Class A	FOXA
+Franklin Resources Inc	BEN
+Freeport-McMoran Copper & Gold Inc	FCX
+Frontdoor	FTDR
+Frontline Ltd	FRO
+FTAI Aviation	FTAI
+Futu Holdings Ltd	FUTU
+G-III Apparel Group Ltd	GIII
+Garmin Ltd. Common Stock (Switzerland)	GRMN
+Gartner Inc.	IT
+GE HealthCare Technologies	GEHC
+GE Vernova LLC	GEV
+Generac Holdings Inc	GNRC
+General Dynamics Corporation	GD
+GENERAL ELECTR	GE
+General Mills Inc	GIS
+General Motors Company Common Stock	GM
+Genius Sports Ltd	GENI
+Genuine Parts Co	GPC
+Geo Group Inc	GEO
+Gilead Sciences Inc	GILD
+Gitlab Inc	GTLB
+GlobalFoundries Inc	GFS
+Globe Life Inc	GL
+Godaddy Inc	GDDY
+Goldman Sachs Group Inc	GS
+Graco Inc	GGG
+Groupon Inc	GRPN
+Guardant Health Inc	GH
+Halliburton Company	HAL
+Hannon Armstrong Sustainable Infrastructure Capital Inc	HASI
+HARLEY-DAVIDSON	HOG
+Haverty Furniture Companies Inc	HVT
+Hayward Holdings Inc	HAYW
+Heico Corporation	HEI
+Heritage Commerce Corp	HTBK
+Hewlett Packard Enterprise Co	HPE
+Hilton Worldwide Holdings Inc	HLT
+Hims Hers Health	HIMS
+Home Depot Inc	HD
+Honeywell International Inc	HON
+Howmet Aerospace Inc	HWM
+HP Inc	HPQ
+HSBC Holdings, plc	HSBC
+Hubbell Inc	HUBB
+Huntington Bancshares Incorporated	HBAN
+Huntsman Corporation	HUN
+IBEX Limited - Common Share	IBEX
+IDEX Corporation	IEX
+IDEXX Laboratories Inc.	IDXX
+Illinois Tool Works Inc	ITW
+Illumina Inc	ILMN
+Imax Corporation Common Stock	IMAX
+Immunovant Inc	IMVT
+Infosys Ltd ADR	INFY
+ING Group NV ADR	ING
+Ingersoll Rand Inc.	IR
+InMode Ltd (INMD)	INMD
+Innovative Industrial Properties Inc	IIPR
+Installed Building Products Inc	IBP
+Insteel Industries	IIIN
+Insulet Corporation	PODD
+INTEL CORP	INTC
+International Business Machine	IBM
+International Paper Company	IP
+International Seaways Inc	INSW
+Intuit Inc	INTU
+Intuitive Surgical Inc	ISRG
+ITT Inc.	ITT
+J & J Snack Foods Corp. - Common Stock	JJSF
+Jack Henry & Associates Inc.	JKHY
+JD.com Inc Adr	JD
+Jfrog Ltd	FROG
+Johnson Controls International PLC	JCI
+JOHNSON&JOHNSON	JNJ
+JP MORGAN CHASE	JPM
+Karman Holdings Inc	KRMN
+Karooooo Ltd	KARO
+Ke Holdings Inc	BEKE
+Keurig Dr Pepper	KDP
+Keysight Technologies Inc.	KEYS
+Kimberly-Clark Corporation Common Stock	KMB
+Kimco Realty Corporation (HC) Common Stock	KIM
+Kinder Morgan	KMI
+Kinsale Capital Group Inc	KNSL
+KKR & Co LP	KKR
+KLA Corporation	KLAC
+Kodiak Gas Services Inc	KGS
+Kohl’s Corp	KSS
+Kraft Heinz Co	KHC
+Kratos Defense & Security Solutions	KTOS
+Kroger Company	KR
+L3Harris Technologies, Inc	LHX
+Lam Research Corp	LRCX
+Lantheus Holdings Inc	LNTH
+Las Vegas Sands Corp. Common Stock	LVS
+Lattice Semiconductor Corporation	LSCC
+Lennar Corporation	LEN
+Levi Strauss & Co Class A	LEVI
+LGI Homes	LGIH
+Li Auto Inc	LI
+Liberty Oilfield Services Inc	LBRT
+Linde PLC	LIN
+Live Nation Entertainment Inc	LYV
+Lockheed Martin Corporation	LMT
+Lowe’s Companies Inc	LOW
+Lululemon Athletica Inc	LULU
+LYFT Inc	LYFT
+Macy’s Inc	M
+Magnite Inc	MGNI
+Manchester United Ltd. Class A Ordinary Shares	MANU
+Manhattan Associates Inc.	MANH
+Marathon Digital Holdings Inc	MARA
+Marathon Petroleum Corp	MPC
+Marriott International - Class A Common Stock	MAR
+Marvell Technology Group Ltd	MRVL
+Mastercard Inc	MA
+Match Group	MTCH
+Mattel	MAT
+McCormick & Company Incorporated	MKC
+McDonald’s Corporation	MCD
+McKesson Corporation	MCK
+MEDIFAST INC	MED
+Medpace Holdings Inc.	MEDP
+Medtronic PLC	MDT
+MercadoLibre Inc.	MELI
+Merck & Company Inc	MRK
+Meta Platforms	META
+MetLife	MET
+Mettler-Toledo International Inc.	MTD
+MGIC Investment	MTG
+MGM Resorts International	MGM
+Microchip Technology Inc	MCHP
+Micron Technology	MU
+Microsoft Corporation - Common Stock	MSFT
+MicroStrategy Incorporated	MSTR
+Minerals Technologies Inc	MTX
+Mobileye Global Inc	MBLY
+Moderna Inc	MRNA
+Moelis & Co	MC
+Molina Healthcare Inc	MOH
+monday.com Ltd. - Ordinary Shares	MNDY
+Mondelez International Inc	MDLZ
+MongoDB	MDB
+Monolithic Power Systems Inc.	MPWR
+Monster Beverage Corp	MNST
+Moody's Corporation Common Stock	MCO
+Morgan Stanley Common Stock	MS
+Morningstar	MORN
+Motorola Solutions Inc.	MSI
+Movado Group Inc	MOV
+MPLX LP	MPLX
+MSCI Inc.	MSCI
+Myriad Genetics	MYGN
+Nano Nuclear Energy	NNE
+Nasdaq	NDAQ
+Natera	NTRA
+National Bankshares Inc	NKSH
+Ncino	NCNO
+Nebius Group N.V	NBIS
+NerdWallet	NRDS
+NetApp Inc	NTAP
+NetEase Inc.	NTES
+Netflix	NFLX
+New Oriental Education & Technology	EDU
+Newmont Goldcorp Corp	NEM
+NEWS Corporation	NWS
+Nextera Energy Inc	NEE
+Nike	NKE
+Nio Inc Class A ADR	NIO
+Nordson Corporation	NDSN
+Northern Trust	NTRS
+Northrop Grumman Corporation	NOC
+Norwegian Cruise Line Holdings Ltd	NCLH
+Nov Inc	NOV
+Novartis AG ADR	NVS
+Novavax	NVAX
+Novo Nordisk A/S	NVO
+NRG Energy Inc	NRG
+Nu Holdings Ltd	NU
+Nucor Corp	NUE
+Nuscale Power	SMR
+Nutanix Inc	NTNX
+nVent Electric PLC	NVT
+NVIDIA Corporation - Common Stock	NVDA
+NVR Inc.	NVR
+NXP Semiconductors NV	NXPI
+O'Reilly Automotive Inc.	ORLY
+Occidental Petroleum Corporation	OXY
+Ocugen, Inc	OCGN
+Oklo Inc.	OKLO
+Okta Inc	OKTA
+Old Dominion Freight Line	ODFL
+Olin Corporation Common Stock	OLN
+Omega Flex	OFLX
+Omega Healthcare Investors	OHI
+On Holding Ltd	ONON
+ON Semiconductor Corporation	ON
+ONQ Inc	IONQ
+Option Care Health Inc	OPCH
+Oracle Corporation Common Stock	ORCL
+Otis Worldwide	OTIS
+Owens Corning Inc	OC
+Oxford Industries Inc	OXM
+PACCAR Inc	PCAR
+Pacira BioSciences	PCRX
+Packaging Corp of America	PKG
+Palantir Technologies Inc	PLTR
+Palo Alto Networks Inc	PANW
+Pan American Silver Corp. Common Stock	PAAS
+Papa John's International	PZZA
+Paramount Global Class B	PSKY
+Parker-Hannifin Corporation Common	PH
+Paychex	PAYX
+Paycom Software	PAYC
+PayPal Holdings	PYPL
+Paysafe Limited Common Shares	PSFE
+PBF Energy Inc	PBF
+PDD Holdings Inc DRC	PDD
+Peabody Energy Corp	BTU
+Pembina Pipeline Corp	PBA
+PENN Entertainment	PENN
+PepsiCo	PEP
+Permian Resources Corp	PR
+Petroleo Brasileiro S.A. Petrobras ADS	PBR
+PFIZER	PFE
+PG&E CORP	PCG
+PHILIP MORRIS INTL	PM
+Phillips 66	PSX
+Pinterest Inc	PINS
+POLO RALPH LAUR	RL
+PPG Industries	PPG
+PriceSmart	PSMT
+PROCTER &GAMB	PG
+Progressive Corp	PGR
+Progyny Inc	PGNY
+Prologis Inc	PLD
+Provident Financial Services	PFS
+Prudential Financial	PRU
+PTC Inc	PTC
+Public Storage Common Stock	PSA
+PulteGroup Inc	PHM
+Pure Storage Inc	PSTG
+PVH Corp	PVH
+Qiagen N.V. Common Shares	QGEN
+Qnity Electronics, Inc	Q
+Qorvo Inc	QRVO
+Qualcomm Incorporated	QCOM
+Quanta Services	PWR
+Radian Group Inc. Common Stock	RDN
+Ramaco Resources Inc	METC
+Realty Income Corporation Common Stock	O
+Reddit Inc	RDDT
+Regal Rexnord Corporation	RRX
+Regeneron Pharmaceuticals	REGN
+Regions Financial Corporation	RF
+Remitly Global Inc	RELY
+Repligen Corporation	RGEN
+Republic Services, Inc	RSG
+ResMed Inc	RMD
+Revvity Inc	RVTY
+Rivian Automotive	RIVN
+Robinhood Markets	HOOD
+Roblox Corporation Class A Common Stock	RBLX
+Rocket Lab USA Inc	RKLB
+Rockwell Automation, Inc	ROK
+Roku Inc	ROKU
+Rollins	ROL
+Root Inc	ROOT
+Roper Technologies	ROP
+Ross Stores	ROST
+Royal Bank Of Canada Common Stock	RY
+Royal Caribbean Cruises Ltd. Common Stock	RCL
+Royal Gold	RGLD
+Rtx Corp	RTX
+Rubrik Inc	RBRK
+S&P Global Inc. Common Stock	SPGI
+Sabine Royalty Trust	SBR
+Salesforce	CRM
+Samsara Inc	IOT
+Sanofi ADR	SNY
+SAP SE ADR	SAP
+Sarepta Therapeutics Inc	SRPT
+Schlumberger NV	SLB
+Scholastic Corporation - Common Stock	SCHL
+Schrodinger	SDGR
+Sea Ltd	SE
+Seagate Technology PLC	STX
+Semtech Corporation	SMTC
+SentinelOne Inc	S
+ServiceNow Inc	NOW
+Shake Shack	SHAK
+Shell PLC ADR	SHEL
+Sherwin-Williams Company	SHW
+Shift4 Payments	FOUR
+Shopify Inc	SHOP
+Shutterstock	SSTK
+Signet Jewelers Ltd	SIG
+Silgan Holdings Inc. Common Stock	SLGN
+Sirius XM Holdings Inc. - Common Stock	SIRI
+Skyworks Solutions Inc	SWKS
+SM Energy Co	SM
+Smith & Wesson Brands	SWBI
+Smurfit WestRock plc	SW
+Snap Inc. Class A Common Stock	SNAP
+Snap-On Incorporated Common Stock	SNA
+Snow Lake Resources Ltd. - Common Shares	LITM
+Snowflake Inc. Class A Common Stock	SNOW
+SoFi Technologies	SOFI
+SolarEdge Technologies Inc	SEDG
+Sonos Inc	SONO
+SoundHound AI	SOUN
+Southern Company	SO
+Southern Copper Corporation	SCCO
+Southwest Airlines Company	LUV
+Sportradar Group AG	SRAD
+Spotify Technology S.A. Ordinary Shares	SPOT
+STARBUCKS CORP	SBUX
+Starwood Property Trust Inc	STWD
+State Street Corp	STT
+Steven Madden	SHOO
+Stock Yards Bancorp	SYBT
+StoneX Group Inc. - Common Stock	SNEX
+Structure Therapeutics Inc ADR	GPCR
+Stryker Corporation	SYK
+Sturm Ruger & Company Inc	RGR
+Suncor Energy Inc. Common Stock	SU
+Super Micro Computer Inc	SMCI
+Symbotic Inc	SYM
+Synopsys Inc	SNPS
+Synovus Financial Corp	SNV
+T ROWE PRICE GP	TROW
+T-Mobile US	TMUS
+Taiwan Semiconductor Manufacturing	TSM
+Take-Two Interactive Software	TTWO
+Tapestry Inc	TPR
+Targa Resources Inc	TRGP
+Target Corporation Common Stock	TGT
+Team Inc	TEAM
+TechnipFMC PLC	FTI
+TechTarget	TTGT
+Teck Resources Ltd Class B	TECK
+Teekay Tankers Ltd.	TNK
+Teradyne	TER
+Tesla Motors Inc	TSLA
+Texas Instruments Incorporated	TXN
+Texas Pacific Land Corporation	TPL
+Texas Roadhouse	TXRH
+Textron Inc	TXT
+TG Therapeutics Inc	TGTX
+The Bancorp	TBBK
+The Bank of New York Mellon Corporation Common Stock	BK
+The Cheesecake Factory	CAKE
+The Cigna Group	CI
+The Cooper Companies	COO
+The Goodyear Tire & Rubber Company - Common Stock	GT
+The Hershey Company Common Stock	HSY
+The Mosaic Company	MOS
+The Trade Desk	TTD
+The Travelers Companies	TRV
+The York Water Company - Common Stock	YORW
+Thermo Fisher Scientific Inc	TMO
+Thomson Reuters Corp Common Shares	TRI
+Tidewater Inc. Common Stock	TDW
+TJX Companies	TJX
+TKO Group Holdings	TKO
+Toast Inc	TOST
+TORM plc - Class A Common	TRMD
+Toyota Motor Corporation Common Stock	TM
+Tractor Supply Company	TSCO
+Transdigm Group Incorporated	TDG
+TransMedics Group	TMDX
+TripAdvisor Inc	TRIP
+Truist Financial Corp	TFC
+Trump Media & Technology Group Corp	DJT
+Tucows Inc. - Common Stock	TCX
+Turning Point Brands	TPB
+Twilio Inc	TWLO
+Tyler Technologies	TYL
+Tyson Foods	TSN
+U-Haul Holding Company Common Stock	UHAL
+U.S. Bancorp Common Stock	USB
+Uber Technologies	UBER
+Ubiquiti Inc. Common Stock	UI
+UBS Group AG Registered Ordinary Shares	UBS
+UGI Corporation	UGI
+Uipath Inc	PATH
+Ulta Beauty	ULTA
+Under Armour	UAA
+Union Pacific Corporation	UNP
+United Airlines Holdings	UAL
+United Natural Foods	UNFI
+United Parcel Service	UPS
+United Rentals	URI
+United States Steel Corporation	X
+UnitedHealth Group Incorporated	UNH
+Unity Software Inc	U
+Upstart Holdings Inc	UPST
+Upwork Inc. - Common Stock	UPWK
+Vale SA ADR	VALE
+Valero Energy Corporation Common Stock	VLO
+Varex Imaging Corporation - Common Stock	VREX
+Varonis Systems	VRNS
+Veeco Instruments Inc. - Common Stock	VECO
+Veeva Systems Inc Class A	VEEV
+VeriSign	VRSN
+Verisk Analytics	VRSK
+Verizon Communications Inc. Common Stock	VZ
+Vertex Pharmaceuticals Inc	VRTX
+Vertiv Holdings Co	VRT
+VF Corporation	VFC
+Via Renewables	VIA
+ViaSat	VSAT
+Viatris Inc. - Common Stock	VTRS
+Viavi Solutions Inc.	VIAV
+VICI Properties	VICI
+Victorias Secret & Co. Common Stock	VSCO
+Viking Therapeutics	VKTX
+Viper Energy Ut	VNOM
+Vipshop Holdings Limited	VIPS
+Visa Inc.	V
+Vistra Energy Corp	VST
+VODAFONE GROUP PLC	VOD
+W.W. Grainger, Inc	GWW
+Walgreens Boots Alliance Inc	WBA
+Walmart Inc. Common Stock	WMT
+Warner Bros. Discovery	WBD
+Warner Music Group Corp. - Class A Common Stock	WMG
+Waste Connections	WCN
+Waste Management Inc	WM
+Watsco Inc	WSO
+Wayfair Inc	W
+WD-40 Company - Common Stock	WDFC
+Wells Fargo & Company Common Stock	WFC
+Welltower Inc	WELL
+West Pharmaceutical Services Inc	WST
+Western Alliance Bancorporation	WAL
+Western Digital Corporation - Common Stock	WDC
+Whirlpool Corporation Common Stock	WHR
+Wix.com Ltd. - Ordinary Shares	WIX
+Woodward, Inc.	WWD
+Workday Inc	WDAY
+WW International Inc	WW
+Wynn Resorts Limited	WYNN
+Xcel Energy	XEL
+Xenon Pharmaceuticals Inc. - Common Shares	XENE
+Xerox Holdings Corporation - Common Stock	XRX
+Xp Inc	XP
+Xpeng Inc	XPEV
+Xperi Inc. Common Stock	XPER
+XPO Inc	XPO
+Xylem Inc.	XYL
+Yelp	YELP
+Yum! Brands	YUM
+Zeta Global Holdings	ZETA
+Zillow Group Inc Class C	Z
+ZIM Integrated Shipping Services Ltd	ZIM
+Zions Bancorporation	ZION
+Zoetis Inc	ZTS
+Zoom Video Communications	ZM
+Zscaler Inc	ZS
+ZTO Express (Cayman) Inc. American Depositary Shares	ZTO
